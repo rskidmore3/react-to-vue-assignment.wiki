@@ -70,7 +70,6 @@ N/A
 
 
 ### Open Questions 
-Do I want to use a component library for the Accordion?
-
-Do I want to use an npm plug in for the list Table and inline Sorting?
+- Do I want to use a component library for the Accordion?
+- Do I want to use an npm plug in for the list Table and inline Sorting?
 
