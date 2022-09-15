@@ -27,6 +27,7 @@ I need to learn Vue. The best way to do is recreate my technical assessment in V
 
 ### User Story 
 As a { type of user }, I want { goal }, so that { reason }.
+
 As a lover of games, I want to view a list of games, enter new games, update games, and delete old games, so that maintain a complete and uncluttered list of games. 
 
 
