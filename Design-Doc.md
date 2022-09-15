@@ -13,6 +13,7 @@ I need to learn Vue. The best way to do is recreate my technical assessment in V
 - Validate information in the form 
 - Create a kick ass readme 
 - Mobile Responsive 
+- Reach an MVP quickly
 - Try to fit in stretch feature
 
 
