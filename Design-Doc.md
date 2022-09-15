@@ -10,7 +10,7 @@ I need to learn Vue. The best way to do is recreate my technical assessment in V
 ### Goals 
 - C.R.U.D. functionality for the Games list 
 - Pagination for the games list 
-- Validate information in form 
+- Validate information in the form 
 - Create a kick ass readme 
 - Mobile Responsive 
 - Try to fit in stretch feature
